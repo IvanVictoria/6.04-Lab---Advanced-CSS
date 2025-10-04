@@ -1,25 +1,62 @@
 <!doctype html>
 <html>
-
+<link rel="stylesheet" href="style.css">
 <head>
   <meta charset="utf-8">
-  <title>CS208 - Starter Code (UPDATE ME)!</title>
+  <title>CS208 - Dealer Incentives</title>
   <meta name="description" content="">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <h1>HTML Rocks!!</h1>
-  <ul>
-  <li><a href="/hello">Click here to say hello</a></li>
-  <li><button id="hello-link">Click Me!</button></li>
-  <li><button id="joke-button">Dad Joke!</button></li>
-  <script src="script.js"></script>
-  </ul>
-  <img src="funny.png" alt="Funny Image" width="300" height="200">
+  <h1>Comparison of Dealer Incentives and Loan Offers</h1>
 
-  <h2 id="joke-display"></h2>
+  <div class="container">
+    <section class="offer">
+      <h2 class="offer-title">Offer A</h2>
+      <div class="offer-contents">
+        <p>Cash rebate: $1,000</p>
+        <p>APR: 3.5%</p>
+        <p class="final-value">Final Price: $20,000</p>
+      </div>
+    </section>
+
+    <section class="offer">
+      <h2 class="offer-title">Offer B</h2>
+      <div class="offer-contents">
+        <p>Cash rebate: $500</p>
+        <p>APR: 4.0%</p>
+        <p class="final-value">Final Price: $20,500</p>
+      </div>
+    </section>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Dealer</th>
+        <th>Incentive</th>
+        <th>APR</th>
+        <th>Final Price</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Dealer 1</td>
+        <td>$1,000</td>
+        <td>3.5%</td>
+        <td class="final-value">$20,000</td>
+      </tr>
+      <tr>
+        <td>Dealer 2</td>
+        <td>$500</td>
+        <td>4.0%</td>
+        <td class="final-value">$20,500</td>
+      </tr>
+    </tbody>
+  </table>
+
+
 </body>
 
 </html>
